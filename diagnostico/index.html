@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Diagnóstico do Jardim Financeiro do Casal | Éden</title>
+  <meta name="description" content="Descubram em três minutos a fase financeira do casal e recebam o primeiro cuidado recomendado para o jardim de vocês.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://edenfinance.com.br/diagnostico/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/app.css">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Em que fase está o jardim financeiro de vocês?">
+  <meta property="og:description" content="Façam o diagnóstico gratuito do Éden e descubram o próximo cuidado financeiro do casal.">
+  <meta property="og:url" content="https://edenfinance.com.br/diagnostico/">
+  <meta property="og:image" content="https://edenfinance.com.br/images/garden-jardim.png">
+</head>
+<body class="diagnostic-page">
+  <header class="diagnostic-header"><a href="/" class="diagnostic-brand" aria-label="Voltar para Éden"><svg viewBox="0 0 80 80" aria-hidden="true"><path class="gold" d="M22 15c7-10 29-10 36 0"/><circle cx="18" cy="23" r="3.2"/><circle cx="62" cy="23" r="3.2"/><path d="M18 31c1 13 7 20 21 28M62 31c-1 13-7 20-21 28M20 32c8 0 15 5 20 15M60 32c-8 0-15 5-20 15M40 56V34m0 7c-7-1-11-5-12-11 7 0 11 3 12 8m0 4c7-1 11-5 12-11-7 0-11 3-12 8M12 65c17-8 39-8 56 0"/></svg><b>Éden</b></a><span>Diagnóstico do Jardim</span><a href="/">Voltar ao site</a></header>
+  <main class="diagnostic-main">
+    <section class="diagnostic-intro" id="intro"><small>DIAGNÓSTICO GRATUITO · 3 MINUTOS</small><h1>Descubram a fase do jardim financeiro de vocês</h1><p>Não existem respostas certas. A leitura considera organização, proteção, diálogo e capacidade de construir planos juntos.</p><ul><li>Sem dados bancários</li><li>Resultado imediato</li><li>Nenhum valor será solicitado</li></ul><button id="start">Começar diagnóstico →</button></section>
+    <form id="quiz" hidden>
+      <div class="quiz-progress"><span id="progress-label">Pergunta 1 de 6</span><div><i id="progress-bar"></i></div></div>
+      <fieldset data-question="0"><legend>Como vocês acompanham receitas e despesas?</legend><label><input type="radio" name="q0" value="0"> Ainda não acompanhamos juntos</label><label><input type="radio" name="q0" value="1"> Conversamos quando surge algum problema</label><label><input type="radio" name="q0" value="2"> Registramos parte das movimentações</label><label><input type="radio" name="q0" value="3"> Temos uma visão mensal organizada</label></fieldset>
+      <fieldset data-question="1" hidden><legend>Quanto tempo a reserva atual protegeria as despesas essenciais?</legend><label><input type="radio" name="q1" value="0"> Ainda não temos reserva</label><label><input type="radio" name="q1" value="1"> Menos de um mês</label><label><input type="radio" name="q1" value="2"> Entre um e três meses</label><label><input type="radio" name="q1" value="3"> Mais de três meses</label></fieldset>
+      <fieldset data-question="2" hidden><legend>Como vocês lidam com cartões e despesas recorrentes?</legend><label><input type="radio" name="q2" value="0"> Frequentemente somos surpreendidos</label><label><input type="radio" name="q2" value="1"> Sabemos aproximadamente quanto será cobrado</label><label><input type="radio" name="q2" value="2"> Acompanhamos faturas e assinaturas</label><label><input type="radio" name="q2" value="3"> Revisamos e planejamos essas despesas</label></fieldset>
+      <fieldset data-question="3" hidden><legend>Vocês possuem objetivos financeiros compartilhados?</legend><label><input type="radio" name="q3" value="0"> Ainda não conversamos sobre isso</label><label><input type="radio" name="q3" value="1"> Temos desejos, mas sem plano</label><label><input type="radio" name="q3" value="2"> Uma meta já possui valor ou prazo</label><label><input type="radio" name="q3" value="3"> Fazemos aportes recorrentes nas metas</label></fieldset>
+      <fieldset data-question="4" hidden><legend>Como são as conversas sobre dinheiro?</legend><label><input type="radio" name="q4" value="0"> Evitamos ou terminam em tensão</label><label><input type="radio" name="q4" value="1"> Acontecem apenas quando necessário</label><label><input type="radio" name="q4" value="2"> Conseguimos conversar com alguma tranquilidade</label><label><input type="radio" name="q4" value="3"> Temos acordos e revisões frequentes</label></fieldset>
+      <fieldset data-question="5" hidden><legend>Como vocês enxergam patrimônio e investimentos?</legend><label><input type="radio" name="q5" value="0"> Ainda parece distante</label><label><input type="radio" name="q5" value="1"> Queremos começar, mas não sabemos como</label><label><input type="radio" name="q5" value="2"> Já fazemos alguns aportes</label><label><input type="radio" name="q5" value="3"> Acompanhamos uma estratégia de longo prazo</label></fieldset>
+      <div class="quiz-actions"><button type="button" id="back" disabled>← Voltar</button><button type="button" id="next" disabled>Continuar →</button></div>
+    </form>
+    <section class="diagnostic-result" id="result" hidden aria-live="polite"></section>
+  </main>
+  <script type="module" src="/diagnostico/diagnostico.js"></script>
+</body>
+</html>
